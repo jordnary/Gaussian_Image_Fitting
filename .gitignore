@@ -9,6 +9,12 @@ __pycache__/
 # Outputs (generated at runtime)
 outputs*/
 
+# Local report drafts
+report/
+
+# Local assignment documentation
+docs/
+
 # System
 .DS_Store
 Thumbs.db
@@ -18,4 +24,3 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
-
