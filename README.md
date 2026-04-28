@@ -24,6 +24,7 @@ Gaussian_Image_Fitting/
 |
 |-- experiments/
 |   |-- assignment2_settings.py
+|   |-- generate_ablation_visuals.py
 |   |-- run_assignment2.py
 |
 |-- data/
@@ -60,7 +61,10 @@ Gaussian_Image_Fitting/
 | 路径 | 说明 |
 | --- | --- |
 | `experiments/assignment2_settings.py` | 保存可编辑的任务配置，用于控制受约束的图像拟合设置。 |
+| `experiments/generate_ablation_visuals.py` | 生成消融实验可视化图像，包括 loss 曲线、重建图和绝对误差图。 |
 | `experiments/run_assignment2.py` | 根据 `assignment2_settings.py` 中的配置运行预设任务流程。 |
+
+该目录中的脚本代码会进入仓库；脚本运行后生成的图片、指标汇总和缓存文件保存在本地输出目录中，并由 `.gitignore` 忽略。
 
 ## 数据目录
 
